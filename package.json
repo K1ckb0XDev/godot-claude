@@ -1,0 +1,14 @@
+{
+  "name": "godot-claude",
+  "version": "1.0.0",
+  "description": "Claude Code AI assistant for Godot Web Editor with project import bridge",
+  "main": "server.js",
+  "private": true,
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.16.0",
+    "dotenv": "^16.4.0"
+  }
+}
